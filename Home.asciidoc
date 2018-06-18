@@ -1,2 +1,2 @@
 Welcome to the Roboai2 wiki!
-Hello this is page for robo which is controlled using app
+Hello this is page for robo which is controlled using MIT App.
