@@ -20,9 +20,56 @@ Citing a source means that you show, within the body of your text, that you took
 
 Fig. 1 Car wipers [6]
 
-<img src="https://lh3.googleusercontent.com/OYdK9Pv1pdk/UvTeE_XO5DI/AAAAAAAAA4Q/IK0BeTZZJM4/w530-h398-n/dvorniki.gif" width="200">
+<img src="https://i.ytimg.com/vi/D_KIOr_TpcM/maxresdefault.jpg" width="200">
 
-Citations are a short way to uniquely identify a published work (e.g. book, article, chapter, web site).  They are found in bibliographies and reference lists and are also collected in article and book databases. Citations consist of standard elements, and contain all the information necessary to identify and track down publications, including:
+Fig. 2 Wiper mechanism [7]
+
+Citations are a short way to uniquely identify a published work (e.g. book, article, chapter, web site).  They are found in bibliographies and reference lists and are also collected in article and book databases. Citations consist of standard elements, and contain all the information necessary to identify and track down publications, including
+- Author name(s)
+- Titles of books, articles, and journals
+- Date of publication
+- Page numbers
+- Volume and issue numbers (for articles) 
+
+Citations may look different, depending on what is being cited and which style was used to create them. Choose an appropriate style guide for your needs.  Here is an example of an article citation using four different citation styles.  Notice the common elements as mentioned below and the table contans the different styles for citing you have to refer the IEEE Style
+
+- **Author** - R. Langer						
+- **Article Title** - New Methods of Drug Delivery
+- **Source Title** - Science
+- **Volume and issue** - Vol 249, issue 4976
+- **Publication Date** - 1990
+- **Page numbers** - 1527-1533
+
+Captions are to be put below every image, graph or picture. The caption should include “Fig. X” before the caption, where X is the figure number. The caption put can be observed below the two images shown in this document. Similarly the captions are to be put above the tables, like shown below. 
+At the end of the report include the reference section. Examples on how various references can be included are shown below. 
+References:
+
+**Example 1 - Journal:** Author Name, Year of publishing, Title of the project, Title of the Journal, Edition, Page numbers.
+
+[1] Kleiner, B. M.  (1998). Macroergonomic analysis of formalization in a dynamic work system.   Applied Ergonomics29(4), 255-259.
+
+**Example 2 - Conference Proceedings:**  Author Name, Year of the publication, Title of the Project, Title of the conference, Place of conference, Date of conference, Page numbers as according to conference proceedings.
+
+[2]  Hahn, H. A. &deVries, J.  A.  (1991).   Identification of human errors of commission using Sneak Analysis.Proceedings of the Human Factors Society 35th Annual Meeting.San Francisco, 2-6 September, 1080-1084.
+
+**Example 3 - Book:** Author Name, Year of Publication, Title of the book, Edition, Publisher.
+
+[3] Embrey, D. E., Kontogiannis, T., Green, M.  (1994).  Preventing Human Error in Process Safety. Centre for Chemical 
+    Process Safety CCP.  New York, NY:   American Institute of Chemical Engineers. 
+
+**Example 4 - Web Page:** Author of web page (if available).  (Date of publication). Title of web page. Retrieved from URL (web address).
+
+[4] Knaresboro, T.(August 31, 2010).  How to Make the Perfect French Fry.  
+     Retrieved from http://www.popularmechanics.com/science/how-to-make-the-perfect-french-fry.
+
+[5] 2016 dictonary.com, http://www.dictionary.com/browse/bibliography
+
+[6] https://c1.staticflickr.com/1/563/32126678760_67fd7b1cec_o.jpg
+
+[7] https://i.ytimg.com/vi/D_KIOr_TpcM/maxresdefault.jpg
+
+
+
 
 
 
